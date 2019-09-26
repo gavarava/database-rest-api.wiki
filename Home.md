@@ -1,6 +1,6 @@
 Welcome to the database-rest-api wiki!
 <p> The Database Rest API acts like a proxy between various services that require access to Data from a Database.
-[Trello](https://trello.com/b/CFMI80Jk/database-rest-api-version-1)
+
 ***
 
 > **Why a separate service to read data from a database instead of having its own data store ?**
